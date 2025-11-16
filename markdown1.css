@@ -1,0 +1,119 @@
+#editor2 {
+    background: rgb(155, 162, 189) ;
+    /*border:2px solid black;*/
+    box-shadow: 1px 5px 5px black;
+    position:relative;
+    top:-20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    
+    text-align: center;
+    width:100%;
+    
+}
+#editor4 {
+    background: rgb(155, 162, 189) ;
+    /*border:2px solid black;*/
+    box-shadow: 1px 5px 5px black;
+    position:relative;
+    top: 5px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    height: 10%;
+    text-align: center;
+    width:33%;
+    
+}
+#preview4 {
+    
+    background: rgb(155, 162, 189);
+    box-shadow: 1px 5px 5px black;
+   /* border:2px solid black;*/
+    position:relative;
+    top:-20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    text-align: center;
+    width:100%;
+}
+    .Box1 {
+        overflow: scroll;
+        display: flex;
+        flex-flow: row wrap;
+        border:2px solid black;
+        margin-bottom: 10px;
+        margin-left: 50px;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+       height: 400px;
+       width: 400px;
+        
+        
+
+    }
+    .Box2 {
+        overflow: scroll;
+        display: flex;
+        flex-flow: row wrap;
+        border:2px solid black;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        border-top:-1px solid black;
+        margin-left: 50px;
+        height: 400px;
+       width: 400px;
+        
+    }
+    
+    #editor {
+        margin-top:-30px;
+        background-color: #bacdf5;
+        text-align:left;
+        box-shadow: 1px 5px 5px black; 
+        width:100%;
+        height:90%;
+        padding-left:30px;
+        padding-right: 10px;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;   
+    }
+    #preview {
+        overflow: scroll;
+        margin-top:-35px;
+        text-align: left;
+        padding-left:30px;
+        padding-right: 20px;
+        background-color: #bacdf5;
+        box-shadow: 1px 5px 5px black; 
+        
+    }
+    img[alt=freeCodeCamp] { width: 350px; }
+    blockquote {
+        border-color: rgb(210, 217, 208); 
+        
+        
+    }
+    svg{
+       margin-top: 5px;
+       padding-top: -10px;
+        margin-left: 70px;
+        margin-right:-70px;
+        margin-bottom:5px;
+        
+    }
+    .hellothere{
+        margin-top: -40px;
+        padding-top: -10px;
+         margin-left: -100px;
+         margin-right:10px;
+         margin-bottom:1px;
+         
+     }
+     .moveme{
+        margin-right: -15px;
+        
+     }
